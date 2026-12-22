@@ -8,8 +8,8 @@
   [![Brand](https://img.shields.io/badge/Brand-AWARESPAN-FF4F2B?style=flat-square&labelColor=000000)](https://github.com/awarespan)
   [![Tagline](https://img.shields.io/badge/Tagline-Awareness%20Without%20Boundaries-F5F5F5?style=flat-square&labelColor=1A1A1A)](https://github.com/awarespan)
   [![Problem Statement](https://img.shields.io/badge/Problem%20Statement-An%20AI--Powered%20Safety%20Device-FF4F2B?style=flat-square&labelColor=1A1A1A)](CONTEXT/CONTEXT.md)
-  [![Gateway Status](https://img.shields.io/badge/Gateway-200%20OK%20%28TLS%201.3%29-2ECC71?style=flat-square&labelColor=000000)](https://api.awarespan.bchbenjamin.in/actuator/health)
-  [![Android Release](https://img.shields.io/badge/Android%20Console-v0.4.0-FF4F2B?style=flat-square&labelColor=1A1A1A)](https://github.com/awarespan/android-app/releases/tag/v0.4.0)
+  [Gateway readiness](https://api.awarespan.bchbenjamin.in/actuator/health/readiness)
+  [![Android Release](https://img.shields.io/badge/Android%20Console-v0.6.1-FF4F2B?style=flat-square&labelColor=1A1A1A)](https://github.com/awarespan/android-app/releases/tag/v0.6.1)
   [![Academic ID](https://img.shields.io/badge/Academic%20ID-24UTAI13-3498DB?style=flat-square&labelColor=1A1A1A)](CONTEXT/CONTEXT.md)
   [![Institution](https://img.shields.io/badge/Institution-Atria%20Institute%20of%20Technology-F5F5F5?style=flat-square&labelColor=000000)](https://atria.edu)
 
@@ -75,15 +75,15 @@ As the primary profile and root project repository for the [`awarespan`](https:/
 | Repository / Module | Role in Ecosystem | Technology Stack | Status |
 | :--- | :--- | :--- | :--- |
 | **[`awarespan/awarespan`](https://github.com/awarespan/awarespan)** *(This Repo)* | Master Project Hub, Public Landing Page & Technical Showcase | Vite, TanStack Start, React 19, Tailwind CSS | **Active / Production** |
-| **[`awarespan/android-app`](https://github.com/awarespan/android-app)** | Mobile Operations Console for Security Personnel & Field Operators | Kotlin, Jetpack Compose, Room DB, Dagger Hilt, Android Keystore | **Release v0.4.0** |
-| **`awarespan/backend`** | Central API Gateway, WebSocket Event Broker & Timescale Database | Java 17, Spring Boot 3.3.4, Neon PostgreSQL, STOMP | **Live (HTTP 200)** |
-| **`awarespan/edge-node`** | Distributed Hardware Runtime, Multi-Modal Sensor Capture & Edge ML | Python 3.11, YOLOv8 (ONNX/TFLite), PyTorch, I2S Audio | **Prototyping** |
+| **[`awarespan/android-app`](https://github.com/awarespan/android-app)** | Mobile Operations Console for Security Personnel & Field Operators | Kotlin, Jetpack Compose, Room DB, Dagger Hilt, Android Keystore | **Release v0.6.1** |
+| **[`awarespan/database`](https://github.com/awarespan/database)** | API gateway, incident records and authenticated WebSocket events | Java 17, Spring Boot, Neon PostgreSQL | [Check readiness](https://api.awarespan.bchbenjamin.in/actuator/health/readiness) |
+| **[`awarespan/node-core-processing`](https://github.com/awarespan/node-core-processing)** | Raspberry Pi visual inference and offline event queue | Python, YOLOv8, SQLite | **Edge prototype** |
 
 ---
 
 ## 🏗️ Master System Architecture
 
-The ecosystem operates across three decoupled, security-hardened architectural tiers:
+The architecture below includes hardware and response research. The current Pi prototype classifies person and dog presence and supported weapon classes. Audio, thermal, aggression, animal threat behavior, and combined inference remain under research. A model observation enters operator review before it becomes a verified incident.
 
 ```mermaid
 flowchart TB
@@ -123,7 +123,7 @@ flowchart TB
     end
 
     subgraph OPERATOR_SURFACES["4. Operator & Public Touchpoints"]
-        APP["AWARESPAN Android Console<br/>(com.awarespan.guardian · v0.4.0)"]
+        APP["AWARESPAN Android Console<br/>(com.awarespan.guardian · v0.6.1)"]
         WEB["AWARESPAN Web Platform<br/>(https://github.com/awarespan/awarespan)"]
     end
 
@@ -136,7 +136,7 @@ flowchart TB
 ```
 
 > [!IMPORTANT]
-> **Strict Security Isolation**: The Android operational console and public web clients **never** connect directly to physical edge hardware nodes, local edge networks, or raw database instances. All communications are mediated, authenticated, and audited through the Spring Boot API Gateway.
+> **Strict Security Isolation**: Android and the private operator console use the authenticated Spring Boot gateway. The public site serves documentation independently of the gateway.
 
 ---
 
@@ -327,7 +327,7 @@ npm run preview
 To confirm the status of the live AWARESPAN cloud gateway:
 ```bash
 # Production Spring Boot Actuator probe
-curl -i https://api.awarespan.bchbenjamin.in/actuator/health
+curl -i https://api.awarespan.bchbenjamin.in/actuator/health/readiness
 
 # Expected Response:
 # HTTP/2 200 
