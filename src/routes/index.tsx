@@ -53,14 +53,14 @@ export const Route = createFileRoute("/")({
 const stats = [
   { k: "25%", v: "conventional apprehension rate in unmonitored sectors" },
   { k: "15–30 min", v: "average emergency dispatch delay in isolated zones" },
-  { k: "< 500 ms", v: "sensor-to-assessment edge processing target" },
+  { k: "< 500 ms", v: "prototype sensor-to-assessment target" },
 ];
 
 const architecturePillars = [
   {
     num: "01",
-    title: "Multi-Modal Detection",
-    desc: "Synchronous capture across visual (1080p NoIR), thermal (MLX90640), and low-power PIR motion sensors.",
+    title: "Visual Detection",
+    desc: "The Pi prototype runs a visual pipeline. Audio, thermal and combined inference are research capabilities.",
     status: "IMPLEMENTED (PROTOTYPE)",
     isImplemented: true,
     icon: Eye,
@@ -68,7 +68,7 @@ const architecturePillars = [
   {
     num: "02",
     title: "Edge Intelligence",
-    desc: "Local neural inference on Raspberry Pi 5 executing YOLOv8n/s models without mandatory cloud round-trips.",
+    desc: "Raspberry Pi 5 runs local models for person and dog presence and supported weapon classes.",
     status: "IMPLEMENTED (PROTOTYPE)",
     isImplemented: true,
     icon: Cpu,
@@ -76,7 +76,7 @@ const architecturePillars = [
   {
     num: "03",
     title: "Threat Assessment",
-    desc: "Contextual two-stage evaluation validating entity classification, threat severity, and persistence prior to action.",
+    desc: "The prototype records detections for human review. Presence, an object classification and a single-frame score are observations.",
     status: "IMPLEMENTED (PROTOTYPE)",
     isImplemented: true,
     icon: ShieldAlert,
@@ -84,7 +84,7 @@ const architecturePillars = [
   {
     num: "04",
     title: "Proportional Response",
-    desc: "Localized acoustic/strobe deterrence for tier-1 triggers; structured alert dispatch for tier-2 emergencies.",
+    desc: "The edge response policy is a prototype. Automated emergency dispatch and production actuation are unverified.",
     status: "IN ACTIVE VALIDATION",
     isImplemented: false,
     icon: Activity,
@@ -92,7 +92,7 @@ const architecturePillars = [
   {
     num: "05",
     title: "Connected Infrastructure",
-    desc: "Distributed node telemetry over MQTT with offline SQLite queuing and Spring Boot / Neon PostgreSQL backend sync.",
+    desc: "The Spring Boot gateway receives node data and stores records in PostgreSQL. The edge can queue events while disconnected.",
     status: "IMPLEMENTED (PROTOTYPE)",
     isImplemented: true,
     icon: Layers,
@@ -100,7 +100,7 @@ const architecturePillars = [
   {
     num: "06",
     title: "Operator Experience",
-    desc: "Native Android application with live incident stream, offline Room caching, and centralized web operational portal.",
+    desc: "Android supports operator workflows and offline cache. The private web console is under integration testing.",
     status: "IMPLEMENTED (BETA)",
     isImplemented: true,
     icon: Smartphone,
@@ -375,40 +375,20 @@ function HomePage() {
                   <span>ecosystem_spec · read_only</span>
                 </div>
                 <pre className="overflow-x-auto p-6 text-xs leading-relaxed text-fog md:text-sm font-mono">
-                  {`[ 01: MULTI-MODAL DETECTION ]
-  ├── Visual: 1080p NoIR Camera + IR Illuminator (CSI)
-  ├── Thermal: MLX90640 32x24 Array (I2C)
-  ├── Low-Power Wake: PIR Motion Sensor (GPIO Interrupt)
-  └── Audio: ReSpeaker Dual-MEMS Microphone (I2S)
-                 │
-                 ▼  sensor synchronization
-[ 02: EDGE INTELLIGENCE CORE — Raspberry Pi 5 ]
-  ├── YOLOv8n Object & Anomaly Inference (TFLite / PyTorch)
-  └── Local Feature Verification (zero cloud dependency for detection)
-                 │
-                 ▼  confidence & context evaluation
-[ 03: THREAT ASSESSMENT ENGINE ]
-  ├── Evaluates threat severity, entity type, and persistence
-  └── Selects proportional action pathway
-                 │
-        ┌────────┴────────┐
-   deterrable        non-deterrable
-        │                 │
-        ▼                 ▼
-[ 04: PROPORTIONAL RESPONSE ]
-  ├── Tier 1: Localized Acoustic & LED Strobe Deterrence (On-site)
-  └── Tier 2: Automated Structured Escalation Packaging (< 500ms target)
-                 │
-                 ▼
-[ 05: CONNECTED INFRASTRUCTURE ]
-  ├── MQTT Telemetry Broker (QoS 1) + REST Fallback
-  ├── Offline SQLite Queue for Uninterrupted Resiliency
-  └── Spring Boot + Neon PostgreSQL Central Event Repository
-                 │
-                 ▼
-[ 06: OPERATOR EXPERIENCE ]
-  ├── Native Android Operator Application (Real-time WebSockets & Room DB)
-  └── Centralized Web Operational Portal & Verified Repositories`}
+                  {`Visual observation
+  ├── Person presence and supported weapon classes
+  │   └── Aggression and other human threats are research
+  ├── Dog presence
+  │   └── Observable threat behavior, reviewed non-threat behavior and abstention are research
+  └── Other animals, fire, audio and thermal inference are future capabilities
+         ↓
+Raspberry Pi local processing and offline event queue
+         ↓
+Spring Boot gateway and PostgreSQL incident records
+         ↓
+Authenticated client review and audit history
+  ├── Android operator application
+  └── Private web console in integration testing`}
                 </pre>
               </div>
             </Reveal>
