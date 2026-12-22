@@ -75,18 +75,17 @@ function ResponsePage() {
               </div>
               <h2 className="mt-4 text-3xl font-bold text-paper">Active On-Site Deterrence</h2>
               <p className="mt-4 text-fog leading-relaxed">
-                Wildlife incursions, perimeter loitering, and restricted-zone trespass. The edge
-                node confirms the entity signature locally, then triggers targeted acoustic bursts
-                and directional strobe warnings directly from the hardware — resolving localized
-                anomalies without unnecessary authority dispatch.
+                The response policy and warning hardware are under validation. Operators can review
+                supported visual detections before recording a decision. Production response times
+                and automated emergency dispatch remain unverified.
               </p>
 
               <ul className="mt-6 space-y-2 text-sm font-mono">
                 <SpecRow k="trigger" v="Perimeter trespass / loitering / animal intrusion" />
                 <SpecRow k="model" v="YOLOv8n edge classifier" />
-                <SpecRow k="actuation" v="GPIO-driven directional strobe + acoustic emitter" />
-                <SpecRow k="latency" v="~ 200 ms localized trigger" />
-                <SpecRow k="status" v="Implemented in hardware prototype" />
+                <SpecRow k="actuation" v="Acoustic warning prototype and planned strobe integration" />
+                <SpecRow k="latency" v="Production latency unverified" />
+                <SpecRow k="status" v="Prototype under validation" />
               </ul>
             </article>
           </Reveal>
@@ -96,7 +95,7 @@ function ResponsePage() {
               <FlowStep
                 icon={Activity}
                 title="DETECT"
-                body="Multi-sensor telemetry crosses confidence baseline."
+                body="The prototype records a visual observation for evaluation."
               />
               <FlowStep
                 icon={AlertTriangle}
@@ -137,7 +136,7 @@ function ResponsePage() {
               <FlowStep
                 icon={ShieldAlert}
                 title="PACKAGE"
-                body="Encodes GPS coordinates, timestamped clip, class ID, and confidence."
+                body="Records available location, timestamps, and classification metadata. Image evidence can accompany supported submissions."
               />
               <FlowStep
                 icon={Radio}

@@ -86,7 +86,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "An AI-Powered Safety Device. Scalable, human-centred edge AI situational awareness and proactive safety ecosystem.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://sip.bchbenjamin.in" },
+      { property: "og:url", content: "https://awarespan.bchbenjamin.in" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "AWARESPAN — Awareness Without Boundaries" },
       {
@@ -97,7 +97,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     ],
     links: [
       { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
-      { rel: "canonical", href: "https://sip.bchbenjamin.in" },
+      { rel: "canonical", href: "https://awarespan.bchbenjamin.in" },
       { rel: "stylesheet", href: appCss },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "" },
@@ -117,7 +117,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           operatingSystem: "Linux, Android, Web",
           description:
             "An AI-Powered Safety Device. AWARESPAN combines edge AI, connected devices, and distributed intelligence to deliver situational awareness without boundaries.",
-          url: "https://sip.bchbenjamin.in",
+          url: "https://awarespan.bchbenjamin.in",
           email: "awarespan@bchbenjamin.in",
           author: {
             "@type": "Organization",
