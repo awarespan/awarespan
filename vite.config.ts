@@ -41,6 +41,6 @@ function fixClientRollupInput(): {
 export default defineConfig({
   plugins: [fixClientRollupInput()],
   nitro: {
-    preset: "vercel",
+    preset: "cloudflare_pages",
   },
 });

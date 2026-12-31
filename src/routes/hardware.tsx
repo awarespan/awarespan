@@ -11,6 +11,7 @@ import {
   ArrowUpRight,
 } from "lucide-react";
 import { PageTransition, Reveal, TerminalLabel } from "../components/PageTransition";
+import { HardwareVisualizer } from "../components/hardware-visualizer/HardwareVisualizer";
 
 export const Route = createFileRoute("/hardware")({
   head: () => ({
@@ -19,19 +20,19 @@ export const Route = createFileRoute("/hardware")({
       {
         name: "description",
         content:
-          "An AI-Powered Safety Device. High-performance edge compute, multi-modal sensing arrays, and resilient network architecture powering AWARESPAN.",
+          "The AWARESPAN Raspberry Pi edge prototype: local visual inference, a durable offline incident queue, and connected operator interfaces. Planned sensors are identified separately.",
       },
       { property: "og:title", content: "AWARESPAN Hardware Architecture" },
       {
         property: "og:description",
         content:
-          "Detailed technical specifications for the AWARESPAN edge node, multi-modal sensors, and distributed network topology.",
+          "Current prototype hardware, planned components, and an interactive conceptual assembly of the AWARESPAN edge node.",
       },
       { name: "twitter:title", content: "Hardware Architecture — AWARESPAN" },
       {
         name: "twitter:description",
         content:
-          "An AI-Powered Safety Device. High-performance edge compute, multi-modal sensing arrays, and resilient network architecture powering AWARESPAN.",
+          "The AWARESPAN Raspberry Pi edge prototype: local visual inference, a durable offline incident queue, and connected operator interfaces. Planned sensors are identified separately.",
       },
     ],
   }),
@@ -54,23 +55,23 @@ const parts: Part[] = [
     id: "rpi5",
     name: "Raspberry Pi 5 (4GB)",
     role: "edge_core",
-    statusBadge: "IMPLEMENTED (PROTOTYPE)",
+    statusBadge: "DEPLOYED EDGE NODE",
     icon: Cpu,
     span: "md:col-span-2 md:row-span-2",
     specs: [
       { k: "cpu", v: "Quad Cortex-A76 @ 2.4 GHz" },
       { k: "ram", v: "4 GB LPDDR4X" },
       { k: "io", v: "PCIe 2.0 · USB-C PD 27 W" },
-      { k: "inference", v: "YOLOv8n/s · TFLite · PyTorch" },
+      { k: "inference", v: "CPU visual specialists · ONNX / PyTorch" },
       { k: "status", v: "Settled hardware baseline" },
     ],
-    note: "Executes the on-device inference pipeline locally. Production upgrade path: Raspberry Pi AI HAT+ with Hailo-10H NPU (up to 40 TOPS).",
+    note: "The live Pi runs the visual inference stack and persists incidents locally before network delivery. The visual model reports presence / object observations, not a complete threat decision.",
   },
   {
     id: "cam",
     name: "RPi Camera Module 3 Wide (NoIR)",
     role: "visual_input",
-    statusBadge: "IMPLEMENTED (PROTOTYPE)",
+    statusBadge: "VISUAL INPUT DEPLOYED",
     icon: Camera,
     span: "md:col-span-2",
     specs: [
@@ -84,7 +85,7 @@ const parts: Part[] = [
     id: "thermal",
     name: "MLX90640 Thermal Sensor",
     role: "thermal_telemetry",
-    statusBadge: "IMPLEMENTED (PROTOTYPE)",
+    statusBadge: "PLANNED · NOT VERIFIED",
     icon: Thermometer,
     span: "",
     specs: [
@@ -98,7 +99,7 @@ const parts: Part[] = [
     id: "pir",
     name: "PIR Motion Sensor",
     role: "wake_trigger",
-    statusBadge: "IMPLEMENTED (PROTOTYPE)",
+    statusBadge: "PLANNED · NOT VERIFIED",
     icon: Radar,
     span: "",
     specs: [
@@ -112,57 +113,57 @@ const parts: Part[] = [
     id: "mic",
     name: "ReSpeaker 2-Mic Pi HAT",
     role: "acoustic_sensing",
-    statusBadge: "IN VALIDATION",
+    statusBadge: "NOT DEPLOYED · INPUT DISABLED",
     icon: Mic,
     span: "md:col-span-2",
     specs: [
       { k: "type", v: "Dual MEMS · omnidirectional" },
       { k: "snr", v: "65 dB signal-to-noise" },
       { k: "interface", v: "I2S direct bus" },
-      { k: "processing", v: "MFCC feature extraction" },
-      { k: "target", v: "Acoustic anomaly verification" },
+      { k: "processing", v: "No active acoustic model" },
+      { k: "target", v: "Research target only; ingestion disabled" },
     ],
   },
   {
     id: "lte",
     name: "SIM7600E-H 4G HAT",
     role: "cellular_uplink",
-    statusBadge: "IMPLEMENTED (PROTOTYPE)",
+    statusBadge: "NOT VERIFIED ON NODE",
     icon: Radio,
     span: "",
     specs: [
       { k: "standard", v: "LTE Cat-4 + 3G/2G fallback" },
       { k: "bands", v: "B1/B3/B5/B8/B40/B41" },
       { k: "gnss", v: "High-precision GPS integrated" },
-      { k: "protocol", v: "MQTT (QoS 1) + REST + SMS" },
+      { k: "protocol", v: "Current network path: configured Wi-Fi / Ethernet" },
     ],
   },
   {
     id: "deter",
     name: "Proportional Deterrent Module",
     role: "tier_1_actuator",
-    statusBadge: "IMPLEMENTED (PROTOTYPE)",
+    statusBadge: "SPEAKER PLAYBACK ONLY · AUTOMATION DISABLED",
     icon: Radio,
     span: "",
     specs: [
-      { k: "audio", v: "Wide-frequency acoustic emitter" },
-      { k: "visual", v: "High-lumen directional LED strobe" },
-      { k: "drive", v: "MOSFET switch via GPIO" },
-      { k: "trigger", v: "Proportional ML activation" },
+      { k: "audio", v: "Node-controlled speaker playback path" },
+      { k: "visual", v: "No verified strobe actuator" },
+      { k: "drive", v: "Automatic actuation is disabled" },
+      { k: "trigger", v: "No autonomous threat response" },
     ],
   },
   {
     id: "power",
     name: "Solar & Battery Management Pack",
     role: "field_power",
-    statusBadge: "FIELD TEST READY",
+    statusBadge: "DESIGN · NOT FIELD VALIDATED",
     icon: Battery,
     span: "md:col-span-2",
     specs: [
       { k: "battery", v: "Li-ion cell pack (swappable)" },
       { k: "solar", v: "20 W PV panel + MPPT controller" },
       { k: "duty", v: "PIR-gated standby minimizes draw" },
-      { k: "uptime", v: "Designed for off-grid operations" },
+      { k: "uptime", v: "No off-grid endurance test recorded" },
     ],
   },
 ];
@@ -181,19 +182,17 @@ function HardwarePage() {
               <span className="text-ember">Edge Node</span> Architecture.
             </h1>
             <p className="mt-6 max-w-3xl text-fog leading-relaxed">
-              The physical node implementation serves as the foundational edge tier of the AWARESPAN
-              intelligent safety ecosystem. Engineered with modular, accessible components, each
-              node delivers localized AI inference, multi-modal sensor fusion, and autonomous threat
-              mitigation while reporting status to the central platform.
+              The deployed prototype is a Raspberry Pi edge node with local visual inference,
+              durable offline incident persistence, and a connected operator pipeline. Person and
+              dog presence and supported object classes are observations; aggression, dog-threat,
+              audio and fused multi-modal decisions are not claimed as production capabilities.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <a
-                href="https://sip-video.vercel.app/"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#hardware-3d-visualizer"
                 className="group inline-flex items-center justify-between gap-4 border border-ember bg-ember px-6 py-3 text-sm font-bold text-void transition-all hover:bg-paper hover:border-paper"
               >
-                <span>[ 3D HARDWARE VISUALIZATION ]</span>
+                <span>[ EXPLORE THE INTERACTIVE 3D ASSEMBLY ]</span>
                 <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </a>
               <a
@@ -206,6 +205,28 @@ function HardwarePage() {
                 <span className="text-ember">→</span>
               </a>
             </div>
+          </Reveal>
+        </div>
+      </section>
+
+      <section id="hardware-3d-visualizer" className="scroll-mt-24 border-b border-iron py-20">
+        <div className="mx-auto max-w-7xl px-6">
+          <Reveal>
+            <TerminalLabel>interactive_exploded_assembly</TerminalLabel>
+            <h2 className="mb-3 text-2xl font-bold text-paper md:text-3xl">
+              Inspect the edge-node concept.
+            </h2>
+            <p className="mb-8 max-w-3xl text-sm leading-relaxed text-fog">
+              This is a conceptual 3D assembly imported from the former standalone visualizer. It is
+              not a verified bill of materials or a claim that every illustrated module is
+              installed. Component status below distinguishes deployed hardware from proposals and
+              research.
+            </p>
+            <HardwareVisualizer />
+            <p className="mt-3 text-xs text-ash">
+              The rendered battery, PIR, cellular, microphone and weather-sealing details are
+              illustrative unless the component list explicitly marks them deployed.
+            </p>
           </Reveal>
         </div>
       </section>
@@ -355,7 +376,7 @@ function MeshDiagram() {
           <span className="h-2 w-2 rounded-full bg-ember" />
           network_mesh_topology.svg
         </span>
-        <span>node_4 = OFFLINE · rerouting active</span>
+        <span>SIMULATION · peer rerouting not deployed</span>
       </div>
       <div className="relative aspect-square w-full grid-bg">
         <svg
@@ -407,8 +428,8 @@ function MeshDiagram() {
         ))}
       </div>
       <div className="border-t border-iron px-4 py-2 text-xs text-ash font-mono">
-        <span className="text-ember">●</span> ember routes = active telemetry sync · dashed =
-        traffic re-routed around simulated offline node
+        <span className="text-ember">●</span> ember routes = illustrative links · dashed =
+        hypothetical offline-path links
       </div>
     </div>
   );

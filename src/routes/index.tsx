@@ -36,7 +36,7 @@ export const Route = createFileRoute("/")({
       {
         property: "og:description",
         content:
-          "An AI-Powered Safety Device. A distributed intelligent safety ecosystem combining edge AI, multi-modal sensing, and proactive response.",
+          "AWARESPAN is an edge-AI safety prototype with local visual observations, offline incident persistence and connected operator interfaces.",
       },
       { property: "og:image", content: HERO_IMG },
       { name: "twitter:title", content: "AWARESPAN — Awareness Without Boundaries" },
@@ -51,9 +51,9 @@ export const Route = createFileRoute("/")({
 });
 
 const stats = [
-  { k: "25%", v: "conventional apprehension rate in unmonitored sectors" },
-  { k: "15–30 min", v: "average emergency dispatch delay in isolated zones" },
-  { k: "< 500 ms", v: "prototype sensor-to-assessment target" },
+  { k: "PI 5", v: "local edge inference node" },
+  { k: "OFFLINE", v: "incident persistence before network delivery" },
+  { k: "HUMAN", v: "operator review remains in the incident workflow" },
 ];
 
 const architecturePillars = [
@@ -168,9 +168,9 @@ function HomePage() {
               Conventional systems record events after harm has already occurred.{" "}
               <strong className="text-paper font-semibold">AWARESPAN</strong> extends situational
               awareness across environments, physical locations, connected devices, and human
-              operators. Combining edge AI, connected sensing, and human-centred deterrence,
-              AWARESPAN establishes an extensible safety ecosystem built for proactive threat
-              mitigation.
+              operators. The current prototype combines local visual observations, durable incident
+              persistence and authenticated operator surfaces. Model observations remain distinct
+              from verified threats and require human review.
             </p>
           </Reveal>
           <Reveal delay={0.25}>
@@ -224,8 +224,8 @@ function HomePage() {
             </h2>
             <p className="mt-3 max-w-3xl text-sm text-fog leading-relaxed">
               AWARESPAN is intentionally engineered beyond conventional CCTV recorders, isolated
-              sensor boards, or weapon detectors. It unites edge intelligence, connected nodes,
-              software platforms, and human judgment.
+              sensor boards, or weapon detectors. It connects edge observations, locally stored
+              incidents, software platforms, and human judgment.
             </p>
           </Reveal>
 
@@ -242,7 +242,7 @@ function HomePage() {
                 </div>
                 <h3 className="mt-4 text-xl text-paper">Proactive Situational Awareness</h3>
                 <p className="mt-3 text-sm text-fog leading-relaxed">
-                  Real-time threat recognition, environmental perception, and multi-modal sensory
+                  Local visual observation, environmental awareness research, and explicitly staged
                   fusion. Rather than streaming raw unanalyzed video feeds to distant servers, each
                   node maintains local contextual intelligence, identifying abnormal events before
                   they escalate into severe harm.
