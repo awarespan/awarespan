@@ -1,0 +1,13 @@
+name = "awaresan"
+cloudflare_pages = true
+
+[build]
+  command = "bun run build"
+  output_dir = "dist"
+
+[routes]
+  # Add custom routes if needed
+  # "/" = "index.html"
+
+[variables]
+  # Add environment variables here
