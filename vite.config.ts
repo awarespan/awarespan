@@ -43,4 +43,12 @@ export default defineConfig({
   nitro: {
     preset: "cloudflare_pages",
   },
+  build: {
+    rollupOptions: {
+      external: ["lucide-react"],
+    },
+    rolldownOptions: {
+      external: ["lucide-react"],
+    },
+  },
 });
