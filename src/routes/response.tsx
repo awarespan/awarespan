@@ -83,7 +83,10 @@ function ResponsePage() {
               <ul className="mt-6 space-y-2 text-sm font-mono">
                 <SpecRow k="trigger" v="Perimeter trespass / loitering / animal intrusion" />
                 <SpecRow k="model" v="YOLOv8n edge classifier" />
-                <SpecRow k="actuation" v="Acoustic warning prototype and planned strobe integration" />
+                <SpecRow
+                  k="actuation"
+                  v="Acoustic warning prototype and planned strobe integration"
+                />
                 <SpecRow k="latency" v="Production latency unverified" />
                 <SpecRow k="status" v="Prototype under validation" />
               </ul>
