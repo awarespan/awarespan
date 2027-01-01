@@ -190,7 +190,7 @@ function HardwarePage() {
             <div className="mt-8 flex flex-wrap gap-4">
               <a
                 href="#hardware-3d-visualizer"
-                className="group inline-flex items-center justify-between gap-4 border border-ember bg-ember px-6 py-3 text-sm font-bold text-void transition-all hover:bg-paper hover:border-paper"
+                className="group inline-flex items-center justify-between gap-4 border border-ember bg-ember px-6 py-3 font-mono text-sm font-normal text-void transition-all hover:bg-paper hover:border-paper"
               >
                 <span>[ EXPLORE THE INTERACTIVE 3D ASSEMBLY ]</span>
                 <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />

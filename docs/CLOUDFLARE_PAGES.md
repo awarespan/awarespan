@@ -8,7 +8,9 @@ This repo is the unified AWARESPAN public project site, including the 3D hardwar
 - Production branch: main
 - Root directory: /
 - Build command: npm ci && npm run build
-- Build output directory: dist (Nitro Cloudflare Pages output)
+- Build output directory: `dist` (Nitro Cloudflare Pages output; also pinned by `pages_build_output_dir = "./dist"` in `wrangler.toml`).
+- Wrangler project name: `awarespan`.
+- Compatibility: `nodejs_compat`, matching Nitro's generated worker configuration.
 - Node version: 22.20.0 (set NODE_VERSION=22.20.0)
 - Production hostname: awarespan.bchbenjamin.in (bind in the AWARESPAN Cloudflare account after review)
 

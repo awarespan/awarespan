@@ -82,7 +82,7 @@ export function HardwareVisualizer() {
       )}
 
       <div className="absolute bottom-5 left-5 right-5 z-10 flex flex-wrap items-end justify-between gap-3">
-        <div className="max-w-xl border border-slate-700 bg-black/75 p-4 text-slate-100 shadow-xl backdrop-blur-md">
+        <div className="max-w-xl border border-slate-700 bg-black/75 p-4 text-slate-100 backdrop-blur-md">
           <p className="text-[10px] tracking-[0.18em] text-slate-400">
             {info ? "SELECTED MODULE" : "INTERACTION"}
           </p>
