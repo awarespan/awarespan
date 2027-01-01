@@ -12,9 +12,9 @@
 | [node-core-processing](https://github.com/awarespan/node-core-processing) | Pi installer, node registration, local inference, SQLite incident queue and gateway | Runs on the Raspberry Pi; model candidates remain separate from active deployment. |
 | [temp_frontend](https://github.com/awarespan/temp_frontend) | Node-hosted device-contribution portal | HTTPS portal; camera contribution only. Microphone ingestion is not deployed. |
 | [web-app](https://github.com/awarespan/web-app) | Authenticated browser operator dashboard | Prepared for Cloudflare Pages at dashboard.awarespan.bchbenjamin.in; not deployed from this work. |
-| [android-app](https://github.com/awarespan/android-app) | Android operator console | Previously synchronised incidents are read from Room without a network connection; cursor catch-up awaits the backend cursor API. |
-| [model-registry](https://github.com/awarespan/model-registry) | Private model-artifact releases and provenance | Store checksummed versioned model assets as pre-releases, never as Git binaries. |
-| [sip-3d-render](https://github.com/awarespan/sip-3d-render) | Original interactive edge-node visualizer source | Being integrated into this repository's Hardware page; no separate Vercel deployment is needed. |
+| [android-app](https://github.com/awarespan/android-app) | Android operator console | Previously synchronised incidents are read from Room without a network connection; cursor-based sync is implemented against the current backend API. |
+| [model-registry](https://github.com/awarespan/model-registry) | Private model-artifact releases and provenance | Store checksummed versioned model assets as pre-releases, with approved binaries tracked on main. |
+| [sip-3d-render](https://github.com/awarespan/sip-3d-render) | Original interactive edge-node visualizer source | Integrated into this repository's Hardware page; no separate Vercel deployment is needed. |
 | [awarespan](https://github.com/awarespan/awarespan) | This project site, technical overview and interactive hardware visualizer | Prepared for Cloudflare Pages; deployment is intentionally not run here. |
 
 ## Live project surfaces
@@ -33,7 +33,7 @@ The private model registry stores release assets, not weight binaries in Git. Ev
 
 ## Hosting and deployment
 
-The unified backend remains on Render through the 1 January 2027 demo. The public project site and 3D hardware visualizer are being prepared for Cloudflare Pages. The private dashboard is prepared for dashboard.awarespan.bchbenjamin.in in AWARESPAN's Cloudflare account. Neither Cloudflare deployment is performed by this repository change.
+The unified backend remains on Render through the 1 January 2027 demo. The public project site and 3D hardware visualizer are have a validated Cloudflare Pages build configuration. The private dashboard is prepared for dashboard.awarespan.bchbenjamin.in in AWARESPAN's Cloudflare account. Neither Cloudflare deployment is performed by this repository change.
 
 Deployment settings and security requirements are documented in [docs/CLOUDFLARE_PAGES.md](docs/CLOUDFLARE_PAGES.md). Training architecture and model acceptance criteria are documented in [training strategy](https://github.com/awarespan/node-core-processing/blob/main/docs/AWARESPAN_TRAINING_STRATEGY_20261228.md). Historical project research and proposed designs remain in docs/CONTEXT.md; they are not a statement that every proposed feature is currently deployed.
 
