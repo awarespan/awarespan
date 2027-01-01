@@ -126,7 +126,7 @@ function TeamPage() {
         <div className="mx-auto max-w-7xl px-6">
           <Reveal>
             <TerminalLabel>team_and_institution.md</TerminalLabel>
-            <h2 className="max-w-3xl text-3xl text-paper md:text-4xl font-bold">
+            <h2 className="max-w-3xl text-3xl text-paper md:text-4xl font-light tracking-tight">
               Project Team & Institution
             </h2>
             <div className="mt-6 border-l-2 border-ember pl-6">
@@ -161,7 +161,7 @@ function TeamPage() {
 
           <div className="mt-16">
             <Reveal delay={0.1}>
-              <h3 className="text-xl text-paper mb-6 font-mono">&gt; faculty_guide</h3>
+              <h3 className="text-xl text-paper mb-6 font-mono font-normal">&gt; faculty_guide</h3>
             </Reveal>
             <Reveal delay={0.15}>
               <HorizontalProfile member={guide} />
@@ -170,7 +170,7 @@ function TeamPage() {
 
           <div className="mt-16 pt-8 border-t border-iron">
             <Reveal delay={0.2}>
-              <h3 className="text-xl text-paper mb-6 font-mono">&gt; team_members</h3>
+              <h3 className="text-xl text-paper mb-6 font-mono font-normal">&gt; team_members</h3>
             </Reveal>
             <div className="flex flex-col gap-6">
               {coreTeam.map((member, i) => (
@@ -196,7 +196,7 @@ function TeamPage() {
 
           <div className="mt-16 pt-8 border-t border-iron">
             <Reveal delay={0.4}>
-              <h3 className="text-xl text-paper mb-6 font-mono">&gt; star_faculty</h3>
+              <h3 className="text-xl text-paper mb-6 font-mono font-normal">&gt; star_faculty</h3>
             </Reveal>
             <Reveal delay={0.45}>
               <HorizontalProfile member={starFaculty} />
@@ -205,7 +205,9 @@ function TeamPage() {
 
           <div className="mt-16 pt-8 border-t border-iron">
             <Reveal delay={0.5}>
-              <h3 className="text-xl text-paper mb-6 font-mono">&gt; industry_mentor</h3>
+              <h3 className="text-xl text-paper mb-6 font-mono font-normal">
+                &gt; industry_mentor
+              </h3>
             </Reveal>
             <Reveal delay={0.55}>
               <HorizontalProfile member={industryMentor} />

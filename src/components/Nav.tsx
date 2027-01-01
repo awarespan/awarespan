@@ -10,11 +10,13 @@ const links = [
 
 export function Nav() {
   return (
-    <header className="sticky top-0 z-50 border-b border-iron bg-void/90 backdrop-blur-sm">
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+    <header className="relative z-50 border-b border-iron bg-void/90 backdrop-blur-sm">
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-10">
         <Link to="/" className="flex items-center gap-2 text-paper">
           <span className="text-ember">●</span>
-          <span className="text-sm font-bold tracking-widest text-paper">AWARESPAN</span>
+          <span className="font-mono text-sm font-normal tracking-widest text-paper">
+            AWARESPAN
+          </span>
           <span className="hidden text-xs text-ash sm:inline">/ safety-ecosystem</span>
         </Link>
         <div className="flex items-center gap-4">
@@ -41,7 +43,7 @@ export function Nav() {
             href="https://drive.google.com/drive/folders/1-srQ-2YbDc3Ptqc_WZ5A1padu-PmNhae"
             target="_blank"
             rel="noopener noreferrer"
-            className="group hidden sm:inline-flex items-center gap-2 border border-ember bg-ember px-4 py-1.5 text-xs font-bold text-void transition-all hover:bg-paper hover:border-paper"
+            className="group hidden sm:inline-flex items-center gap-2 border border-ember bg-ember px-4 py-1.5 text-xs font-normal text-void transition-all hover:bg-paper hover:border-paper"
           >
             <span>[ ACCESS PROJECT RESOURCES ]</span>
             <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />

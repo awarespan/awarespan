@@ -176,7 +176,7 @@ function HardwarePage() {
         <div className="mx-auto max-w-7xl px-6">
           <Reveal>
             <TerminalLabel>hardware_architecture.md</TerminalLabel>
-            <h1 className="max-w-4xl text-4xl text-paper md:text-6xl font-bold">
+            <h1 className="max-w-4xl text-4xl text-paper md:text-6xl font-light tracking-tight">
               The AWARESPAN
               <br />
               <span className="text-ember">Edge Node</span> Architecture.
@@ -213,7 +213,7 @@ function HardwarePage() {
         <div className="mx-auto max-w-7xl px-6">
           <Reveal>
             <TerminalLabel>interactive_exploded_assembly</TerminalLabel>
-            <h2 className="mb-3 text-2xl font-bold text-paper md:text-3xl">
+            <h2 className="mb-3 text-2xl text-paper md:text-3xl font-light tracking-tight">
               Inspect the edge-node concept.
             </h2>
             <p className="mb-8 max-w-3xl text-sm leading-relaxed text-fog">
@@ -237,7 +237,7 @@ function HardwarePage() {
           <div className="mb-8">
             <Reveal>
               <TerminalLabel>bill_of_materials.md</TerminalLabel>
-              <h2 className="text-2xl font-bold text-paper md:text-3xl">
+              <h2 className="text-2xl text-paper md:text-3xl font-light tracking-tight">
                 Edge Node Component Specifications
               </h2>
               <p className="mt-2 text-sm text-fog">
@@ -265,7 +265,7 @@ function HardwarePage() {
                       </span>
                     </div>
                   </div>
-                  <h3 className="mt-5 text-lg font-semibold text-paper">{p.name}</h3>
+                  <h3 className="mt-5 text-lg text-paper font-normal">{p.name}</h3>
                   <ul className="mt-4 space-y-1.5 text-xs font-mono">
                     {p.specs.map((s) => (
                       <li key={s.k} className="flex items-baseline gap-3 border-b border-iron pb-1">
@@ -289,7 +289,7 @@ function HardwarePage() {
         <div className="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-[1fr_1.1fr] lg:items-center">
           <Reveal>
             <TerminalLabel>distributed_network_resilience.md</TerminalLabel>
-            <h2 className="text-3xl font-bold text-paper md:text-5xl">
+            <h2 className="text-3xl text-paper md:text-5xl font-light tracking-tight">
               Distributed Nodes.
               <br />
               <span className="text-ember">Continuous</span> Protection.

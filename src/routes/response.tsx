@@ -45,7 +45,7 @@ function ResponsePage() {
         <div className="mx-auto max-w-7xl px-6">
           <Reveal>
             <TerminalLabel>threat_assessment_and_response.md</TerminalLabel>
-            <h1 className="max-w-4xl text-4xl text-paper md:text-6xl font-bold">
+            <h1 className="max-w-4xl text-4xl text-paper md:text-6xl font-light tracking-tight">
               Two tiers.
               <br />
               <span className="text-ember">Proportional</span> intervention.
@@ -73,7 +73,9 @@ function ResponsePage() {
                   localized deterrence
                 </span>
               </div>
-              <h2 className="mt-4 text-3xl font-bold text-paper">Active On-Site Deterrence</h2>
+              <h2 className="mt-4 text-3xl text-paper font-light tracking-tight">
+                Active On-Site Deterrence
+              </h2>
               <p className="mt-4 text-fog leading-relaxed">
                 The response policy and warning hardware are under validation. Operators can review
                 supported visual detections before recording a decision. Production response times
@@ -169,7 +171,7 @@ function ResponsePage() {
                   emergency escalation
                 </span>
               </div>
-              <h2 className="mt-4 text-3xl font-bold text-paper">
+              <h2 className="mt-4 text-3xl text-paper font-light tracking-tight">
                 Structured Emergency Escalation
               </h2>
               <p className="mt-4 text-fog leading-relaxed">
@@ -202,7 +204,7 @@ function ResponsePage() {
         <div className="mx-auto max-w-7xl px-6">
           <Reveal>
             <TerminalLabel>tier_comparison.tbl</TerminalLabel>
-            <h2 className="text-3xl text-paper md:text-4xl font-bold">
+            <h2 className="text-3xl text-paper md:text-4xl font-light tracking-tight">
               Tier 1 vs Tier 2 Comparison
             </h2>
             <p className="mt-2 text-sm text-fog">

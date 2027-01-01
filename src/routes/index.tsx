@@ -137,10 +137,6 @@ function HomePage() {
         />
         <div className="absolute inset-0 bg-void/85" aria-hidden />
         <div className="absolute inset-0 grid-bg opacity-60" aria-hidden />
-        <div
-          className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-void to-transparent"
-          aria-hidden
-        />
 
         <div className="relative mx-auto flex min-h-[92vh] max-w-7xl flex-col justify-center px-6 py-24">
           <Reveal>
@@ -154,7 +150,7 @@ function HomePage() {
             </div>
           </Reveal>
           <Reveal delay={0.05}>
-            <h1 className="mt-6 text-4xl leading-[1.05] font-bold text-paper sm:text-6xl md:text-7xl">
+            <h1 className="mt-6 text-4xl leading-[1.05] text-paper sm:text-6xl md:text-8xl font-light tracking-tight">
               AWARENESS
               <br />
               WITHOUT
@@ -164,7 +160,7 @@ function HomePage() {
             </h1>
           </Reveal>
           <Reveal delay={0.15}>
-            <p className="mt-8 max-w-2xl text-base text-fog md:text-lg leading-relaxed">
+            <p className="mt-8 max-w-xl text-base text-fog md:text-lg leading-relaxed">
               Conventional systems record events after harm has already occurred.{" "}
               <strong className="text-paper font-semibold">AWARESPAN</strong> extends situational
               awareness across environments, physical locations, connected devices, and human
@@ -214,12 +210,23 @@ function HomePage() {
         </div>
       </section>
 
+      <section className="bg-ember py-12 text-void md:py-16">
+        <div className="mx-auto flex max-w-7xl flex-col gap-3 px-6 md:flex-row md:items-end md:justify-between lg:px-10">
+          <p className="font-mono text-xs uppercase tracking-[0.24em] text-void/75">
+            AWARE + SPAN / THE PLATFORM IDEA
+          </p>
+          <p className="max-w-3xl font-sans text-3xl font-normal leading-tight tracking-tight md:text-5xl">
+            Awareness without boundaries.
+          </p>
+        </div>
+      </section>
+
       {/* BRAND PHILOSOPHY: AWARE + SPAN */}
       <section className="border-b border-iron py-20 bg-carbon/50">
         <div className="mx-auto max-w-7xl px-6">
           <Reveal>
             <TerminalLabel>brand_philosophy.md</TerminalLabel>
-            <h2 className="text-2xl font-bold text-paper sm:text-3xl">
+            <h2 className="text-2xl text-paper sm:text-3xl font-light tracking-tight">
               Understanding the AWARESPAN Paradigm
             </h2>
             <p className="mt-3 max-w-3xl text-sm text-fog leading-relaxed">
@@ -240,7 +247,9 @@ function HomePage() {
                     intelligence & perception
                   </span>
                 </div>
-                <h3 className="mt-4 text-xl text-paper">Proactive Situational Awareness</h3>
+                <h3 className="mt-4 text-xl text-paper font-normal">
+                  Proactive Situational Awareness
+                </h3>
                 <p className="mt-3 text-sm text-fog leading-relaxed">
                   Local visual observation, environmental awareness research, and explicitly staged
                   fusion. Rather than streaming raw unanalyzed video feeds to distant servers, each
@@ -260,7 +269,9 @@ function HomePage() {
                     scale & extensibility
                   </span>
                 </div>
-                <h3 className="mt-4 text-xl text-paper">Extending Reach Across Environments</h3>
+                <h3 className="mt-4 text-xl text-paper font-normal">
+                  Extending Reach Across Environments
+                </h3>
                 <p className="mt-3 text-sm text-fog leading-relaxed">
                   The capability to bridge awareness across physical spaces, diverse hardware nodes,
                   software backends, and community stakeholders. Scalable beyond a single isolated
@@ -281,7 +292,7 @@ function HomePage() {
               <span className="text-xs uppercase tracking-widest text-ember">
                 OFFICIAL PROBLEM STATEMENT
               </span>
-              <h2 className="mt-1 text-2xl font-bold text-paper md:text-3xl">
+              <h2 className="mt-1 text-2xl text-paper md:text-3xl font-light tracking-tight">
                 An AI-Powered Safety Device.
               </h2>
             </div>
@@ -314,7 +325,7 @@ function HomePage() {
             <TerminalLabel>ecosystem_architecture.md</TerminalLabel>
             <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
               <div>
-                <h2 className="text-3xl text-paper md:text-4xl font-bold">
+                <h2 className="text-3xl text-paper md:text-4xl font-light tracking-tight">
                   The Six Architectural Pillars
                 </h2>
                 <p className="mt-3 max-w-2xl text-sm text-fog">
@@ -355,7 +366,7 @@ function HomePage() {
                       <div className="flex h-8 w-8 items-center justify-center border border-iron bg-carbon">
                         <p.icon className="h-4 w-4 text-ember" />
                       </div>
-                      <h3 className="text-lg font-semibold text-paper">{p.title}</h3>
+                      <h3 className="text-lg text-paper font-normal">{p.title}</h3>
                     </div>
                     <p className="mt-3 text-xs leading-relaxed text-fog">{p.desc}</p>
                   </div>
@@ -401,7 +412,7 @@ Authenticated client review and audit history
         <div className="mx-auto max-w-7xl px-6">
           <Reveal>
             <TerminalLabel>sdg_alignment.md</TerminalLabel>
-            <h2 className="text-3xl text-paper md:text-4xl font-bold">
+            <h2 className="text-3xl text-paper md:text-4xl font-light tracking-tight">
               Aligned to UN Sustainable Development Goals
             </h2>
             <p className="mt-3 max-w-2xl text-sm text-fog">
@@ -421,7 +432,7 @@ Authenticated client review and audit history
                       </span>
                       <Icon className="h-4 w-4 text-steel" />
                     </div>
-                    <h3 className="mt-4 text-lg text-paper">{s.title}</h3>
+                    <h3 className="mt-4 text-lg text-paper font-normal">{s.title}</h3>
                     <p className="mt-3 text-sm text-fog leading-relaxed">{s.desc}</p>
                   </article>
                 </Reveal>
@@ -439,7 +450,7 @@ Authenticated client review and audit history
               <TerminalLabel>collaboration_and_evaluation.md</TerminalLabel>
               <div className="grid gap-8 lg:grid-cols-2 lg:items-center">
                 <div>
-                  <h2 className="text-2xl font-bold text-paper md:text-3xl">
+                  <h2 className="text-2xl text-paper md:text-3xl font-light tracking-tight">
                     Engineered for Rigorous Evaluation
                   </h2>
                   <p className="mt-4 text-sm text-fog leading-relaxed">

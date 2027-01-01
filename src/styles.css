@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@400;500&family=Inter:wght@300;400;500;600;700&display=swap");
 @import "tailwindcss" source(none);
 @source "../src";
 @import "tw-animate-css";
@@ -42,23 +43,26 @@
   --color-paper: var(--paper);
   --color-ember: var(--ember);
 
-  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
-  --font-sans: "JetBrains Mono", ui-monospace, monospace;
+  --font-mono: "Chivo Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-sans:
+    "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display:
+    "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
 :root {
   --void: #000000;
-  --carbon: #111111;
-  --graphite: #191919;
-  --iron: #202020;
-  --slate: #3a3a3a;
-  --pewter: #505050;
-  --steel: #606060;
-  --ash: #7e7e7e;
-  --fog: #b4b4b4;
-  --chalk: #d9d9d9;
-  --paper: #eeeeee;
-  --ember: #da5c2c;
+  --carbon: #1a1a1a;
+  --graphite: #1a1a1a;
+  --iron: #3c3c3c;
+  --slate: #3c3c3c;
+  --pewter: #737373;
+  --steel: #737373;
+  --ash: #737373;
+  --fog: #bfbfbf;
+  --chalk: #bfbfbf;
+  --paper: #f5f5f5;
+  --ember: #ff4f2b;
 }
 
 @layer base {
@@ -69,9 +73,25 @@
   body {
     background-color: var(--void);
     color: var(--paper);
-    font-family: var(--font-mono);
+    font-family: var(--font-sans);
     font-feature-settings: "ss01", "cv11";
     -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2 {
+    font-family: var(--font-display);
+    font-weight: 300;
+    letter-spacing: -0.011em;
+  }
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 400;
+  }
+  nav,
+  button,
+  a[class*="bg-ember"],
+  a[class*="border-ember"] {
+    font-family: var(--font-mono);
   }
   ::selection {
     background: var(--ember);

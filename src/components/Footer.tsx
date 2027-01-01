@@ -8,7 +8,9 @@ export function Footer() {
         <div className="grid gap-10 md:grid-cols-3">
           <div>
             <p className="text-xs uppercase tracking-widest text-steel">&gt; project_identity</p>
-            <p className="mt-3 text-lg font-bold tracking-wider text-paper">AWARESPAN</p>
+            <p className="mt-3 font-mono text-lg font-normal tracking-wider text-paper">
+              AWARESPAN
+            </p>
             <p className="mt-1 text-xs text-ember font-medium">Awareness Without Boundaries.</p>
             <p className="mt-2 text-xs text-fog">Problem Statement: An AI-Powered Safety Device.</p>
             <p className="mt-1 text-xs text-ash">
